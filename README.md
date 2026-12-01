@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Raushan Raj!
 
-### 🚀 .NET Developer | Software Engineer | Exploring AI & LLMs
+### 🚀 .NET Full Stack Engineer | C# | ASP.NET Core | Web APIs | SQL Server | Python Automation
 
 Welcome to my GitHub profile!
 
